@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Salesman Dashboard</title>
+<link rel="stylesheet" href="style.css">
+<script src="config.js"></script>
+<script src="script.js"></script>
+</head>
+<body>
+<header><h1>Salesman Dashboard</h1></header>
+<section>
+<h2>Create Inquiry</h2>
+<input type="text" id="client" placeholder="Client Name">
+<input type="text" id="project" placeholder="Project Name">
+<textarea id="scope" placeholder="Scope"></textarea>
+<select id="draftsman">
+  <option>Draftsman 1</option>
+  <option>Draftsman 2</option>
+</select>
+<select id="estimator">
+  <option>Estimator 1</option>
+  <option>Estimator 2</option>
+</select>
+<button onclick="sendData({
+  type:'inquiry', 
+  client:document.getElementById('client').value, 
+  project:document.getElementById('project').value, 
+  scope:document.getElementById('scope').value, 
+  draftsman:document.getElementById('draftsman').value, 
+  estimator:document.getElementById('estimator').value
+})">Submit Inquiry</button>
+
+<h2>Upload Purchase Order (PO)</h2>
+<input type="file" id="poFile">
+<button onclick="uploadFile('poFile', {type:'po'})">Upload PO</button>
+</section>
+</body>
+</html>

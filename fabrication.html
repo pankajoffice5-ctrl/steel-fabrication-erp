@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Fabrication Dashboard</title>
+<link rel="stylesheet" href="style.css">
+<script src="config.js"></script>
+<script src="script.js"></script>
+</head>
+<body>
+<header><h1>Fabrication Team Dashboard</h1></header>
+<section>
+<h2>Update Fabrication Status</h2>
+<input type="text" id="inquiryNo" placeholder="Inquiry No">
+<select id="fabStatus">
+  <option>Not Started</option>
+  <option>In Progress</option>
+  <option>Completed</option>
+</select>
+<button onclick="sendData({
+  type:'fabrication',
+  inquiryNo:document.getElementById('inquiryNo').value,
+  status:document.getElementById('fabStatus').value
+})">Update Status</button>
+</section>
+</body>
+</html>

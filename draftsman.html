@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Draftsman Dashboard</title>
+<link rel="stylesheet" href="style.css">
+<script src="config.js"></script>
+<script src="script.js"></script>
+</head>
+<body>
+<header><h1>Draftsman Dashboard</h1></header>
+<section>
+<h2>Upload Drawings</h2>
+<input type="text" id="inquiryNo" placeholder="Inquiry No">
+<input type="file" id="drawingFile">
+<button onclick="uploadFile('drawingFile', {type:'drawing', inquiryNo:document.getElementById('inquiryNo').value})">Upload Drawing</button>
+
+<h2>Upload BOQ</h2>
+<input type="file" id="boqFile">
+<button onclick="uploadFile('boqFile', {type:'boq', inquiryNo:document.getElementById('inquiryNo').value})">Upload BOQ</button>
+</section>
+</body>
+</html>

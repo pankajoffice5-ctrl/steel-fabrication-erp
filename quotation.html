@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Quotation Dashboard</title>
+<link rel="stylesheet" href="style.css">
+<script src="config.js"></script>
+<script src="script.js"></script>
+</head>
+<body>
+<header><h1>Quotation Maker Dashboard</h1></header>
+<section>
+<h2>Generate Quotation</h2>
+<input type="text" id="inquiryNo" placeholder="Inquiry No">
+<input type="number" id="profit" placeholder="Profit %">
+<input type="number" id="tax" placeholder="Tax %">
+<button onclick="sendData({
+  type:'quotation',
+  inquiryNo:document.getElementById('inquiryNo').value,
+  profit:document.getElementById('profit').value,
+  tax:document.getElementById('tax').value
+})">Generate Quotation</button>
+</section>
+</body>
+</html>

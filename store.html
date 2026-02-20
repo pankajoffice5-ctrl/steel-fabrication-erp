@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Store Dashboard</title>
+<link rel="stylesheet" href="style.css">
+<script src="config.js"></script>
+<script src="script.js"></script>
+</head>
+<body>
+<header><h1>Store / Material Dashboard</h1></header>
+<section>
+<h2>Update Material Status</h2>
+<input type="text" id="inquiryNo" placeholder="Inquiry No">
+<input type="text" id="material" placeholder="Material Name">
+<input type="number" id="qty" placeholder="Quantity">
+<select id="matStatus">
+  <option>Pending</option>
+  <option>Ready</option>
+  <option>Issued</option>
+</select>
+<button onclick="sendData({
+  type:'material',
+  inquiryNo:document.getElementById('inquiryNo').value,
+  material:document.getElementById('material').value,
+  qty:document.getElementById('qty').value,
+  status:document.getElementById('matStatus').value
+})">Update Material</button>
+</section>
+</body>
+</html>

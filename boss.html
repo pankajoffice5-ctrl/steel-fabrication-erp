@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Boss Dashboard</title>
+<link rel="stylesheet" href="style.css">
+<script src="config.js"></script>
+<script src="script.js"></script>
+</head>
+<body>
+<header><h1>Boss Dashboard</h1></header>
+<section>
+<h2>Approve / Reject Tasks</h2>
+<input type="text" id="inquiryNo" placeholder="Inquiry No">
+<select id="bossAction">
+  <option>Approve</option>
+  <option>Reject</option>
+</select>
+<textarea id="bossComment" placeholder="Comments"></textarea>
+<button onclick="sendData({
+  type:'boss',
+  inquiryNo:document.getElementById('inquiryNo').value,
+  action:document.getElementById('bossAction').value,
+  comment:document.getElementById('bossComment').value
+})">Submit</button>
+</section>
+</body>
+</html>

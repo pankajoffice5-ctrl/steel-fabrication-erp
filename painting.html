@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Painting Team Dashboard</title>
+<link rel="stylesheet" href="style.css">
+<script src="config.js"></script>
+<script src="script.js"></script>
+</head>
+<body>
+<header><h1>Painting Team Dashboard</h1></header>
+<section>
+<h2>Update Painting Status</h2>
+<input type="text" id="inquiryNo" placeholder="Inquiry No">
+<select id="paintStatus">
+  <option>Not Started</option>
+  <option>In Progress</option>
+  <option>Completed</option>
+</select>
+<button onclick="sendData({
+  type:'painting',
+  inquiryNo:document.getElementById('inquiryNo').value,
+  status:document.getElementById('paintStatus').value
+})">Update Status</button>
+</section>
+</body>
+</html>

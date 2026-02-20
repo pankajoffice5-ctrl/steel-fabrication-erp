@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Estimator Dashboard</title>
+<link rel="stylesheet" href="style.css">
+<script src="config.js"></script>
+<script src="script.js"></script>
+</head>
+<body>
+<header><h1>Estimator Dashboard</h1></header>
+<section>
+<h2>Upload Estimation</h2>
+<input type="text" id="inquiryNo" placeholder="Inquiry No">
+<input type="file" id="estFile">
+<button onclick="uploadFile('estFile', {type:'estimation', inquiryNo:document.getElementById('inquiryNo').value})">Upload Estimation</button>
+</section>
+</body>
+</html>
